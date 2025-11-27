@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huma's Portfolio - Projects</title>
+    <!-- Load Tailwind CSS for simple, professional styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles to ensure the dark theme looks great and matches index.html */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a2e; /* Dark Purple Background */
+            color: #e4e4e7; /* Light text color */
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background-color: #242645; /* Slightly lighter background for the content box */
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+        .project-card {
+            background-color: #31335a; /* Darker card background */
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 4px solid #ff5757; /* Accent line */
+        }
+        .back-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #57a8ff; /* A blue color for the back button */
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .back-btn:hover {
+            background-color: #4c96e5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Main Heading -->
+        <h1 class="text-4xl font-extrabold mb-4 text-blue-400">
+            My Projects & Work
+        </h1>
+
+        <!-- Project Summary -->
+        <p class="text-lg mb-8 text-gray-300">
+            These are examples of projects that demonstrate my skills in web development and database management.
+        </p>
+
+        <!-- Project 1 Card -->
+        <section class="project-card">
+            <h2 class="text-xl font-bold mb-2 text-white">1. E-commerce Website Mockup</h2>
+            <p class="text-gray-400 mb-2">
+                A static website created using *HTML and Tailwind CSS*. Focuses on responsive design (looks good on mobile and desktop) and clean user interface principles.
+            </p>
+            <p class="text-sm text-pink-400">
+                Skills: HTML, CSS, Tailwind CSS, Responsive Design.
+            </p>
+        </section>
+
+        <!-- Project 2 Card -->
+        <section class="project-card">
+            <h2 class="text-xl font-bold mb-2 text-white">2. Library Management Database</h2>
+            <p class="text-gray-400 mb-2">
+                Designed and implemented a database structure for a library using *MySQL. Includes tables for Books, Members, and Loans, and uses **SQL* queries to manage data.
+            </p>
+            <p class="text-sm text-pink-400">
+                Skills: MySQL, SQL Queries, Database Design.
+            </p>
+        </section>
+
+        <!-- Navigation Button Back to About Me Page -->
+        <div class="mt-10">
+            <!-- This is the button that links back to the main file (index.html) -->
+            <a class="back-btn" href="index.html">
+                ← Back to About Me
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-10 pt-4 border-t border-gray-700 text-center text-sm text-gray-600">
+            &copy; 2025 Huma Zafar Portfolio
+        </footer>
+    </div>
+</body>
+</html>

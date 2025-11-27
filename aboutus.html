@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huma's Portfolio - About Me</title>
+    <!-- Load Tailwind CSS for simple, professional styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles to ensure the dark theme looks great */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a2e; /* Dark Purple Background */
+            color: #e4e4e7; /* Light text color */
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background-color: #242645; /* Slightly lighter background for the content box */
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+        .next-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff5757; /* A bright, inviting color */
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .next-btn:hover {
+            background-color: #e54c4c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Main Heading -->
+        <h1 class="text-4xl font-extrabold mb-4 text-pink-400">
+            Huma Zafar - My Portfolio
+        </h1>
+
+        <!-- Short Introduction -->
+        <p class="text-lg mb-8 text-gray-300">
+            Welcome! This page introduces my skills, background, and goals in the field of Computer Science.
+        </p>
+
+        <!-- About Me Section -->
+        <section class="mb-8">
+            <h2 class="text-2xl font-semibold mb-3 border-b border-pink-400 pb-1">About Me</h2>
+            <p class="text-gray-400 mb-2">
+                I am a dedicated Computer Science student at Kinnaird College, currently focusing on Web Development and Database Management (SQL/MySQL). I am passionate about creating clean, functional, and user-friendly digital solutions.
+            </p>
+            <p class="text-gray-400">
+                My goal is to use technology to solve real-world problems and contribute positively to my studies and future career.
+            </p>
+        </section>
+
+        <!-- Key Skills Section (using an easy-to-explain list) -->
+        <section class="mb-10">
+            <h2 class="text-2xl font-semibold mb-3 border-b border-pink-400 pb-1">Key Skills</h2>
+            <ul class="list-disc list-inside text-gray-400 ml-4">
+                <li>*HTML & CSS:* Building and styling web pages.</li>
+                <li>*Tailwind CSS:* Using simple classes for modern design.</li>
+                <li>*SQL & MySQL:* Database querying and design.</li>
+                <li>*Basic Python:* Programming fundamentals.</li>
+            </ul>
+        </section>
+
+        <!-- Navigation Button to Projects Page -->
+        <div class="text-right">
+            <!-- This is the button that links to the next file (projects.html) -->
+            <a class="next-btn" href="projects.html">
+                View My Projects →
+            </a>
+            <p class="mt-2 text-sm text-gray-500">Click NEXT to see my Project work.</p>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-10 pt-4 border-t border-gray-700 text-center text-sm text-gray-600">
+            &copy; 2025 Huma Zafar Portfolio
+        </footer>
+    </div>
+</body>
+</html>
